@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>IT Ticketing — Demo</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>IT Ticketing — Demo</h1>
+
+    <section class="card">
+      <h2>Create ticket</h2>
+      <input id="title" placeholder="Title" />
+      <textarea id="description" placeholder="Description"></textarea>
+      <select id="priority">
+        <option value="urgent">Urgent</option>
+        <option value="high">High</option>
+        <option value="medium" selected>Medium</option>
+        <option value="low">Low</option>
+      </select>
+      <input id="reporter" placeholder="Reporter email (optional)" />
+      <button id="create">Create</button>
+    </section>
+
+    <section class="card">
+      <h2>Tickets</h2>
+      <div>
+        <label>Status:
+          <select id="filter-status"><option value="">All</option>
+            <option value="new">New</option>
+            <option value="open">Open</option>
+            <option value="in_progress">In Progress</option>
+            <option value="resolved">Resolved</option>
+            <option value="closed">Closed</option>
+          </select>
+        </label>
+        <label>Priority:
+          <select id="filter-priority"><option value="">All</option>
+            <option value="urgent">Urgent</option><option value="high">High</option><option value="medium">Medium</option><option value="low">Low</option>
+          </select>
+        </label>
+        <button id="refresh">Refresh</button>
+        <button id="show-overdue">Show overdue (SLA)</button>
+      </div>
+
+      <div id="tickets"></div>
+    </section>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>
